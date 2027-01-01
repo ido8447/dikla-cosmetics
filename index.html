@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>דיקלה קוסמטיקס | מוצרי טיפוח מקצועיים וקליניקה בבת ים</title>
+  <meta name="description" content="מוצרי טיפוח מקצועיים עם רכיבים פעילים, מיוצרים בישראל, לצד טיפולי פנים ואסתטיקה מתקדמים בקליניקה של דיקלה בבת ים." />
+
+  <!-- Google Fonts: Heebo & Assistant (fixes broken cPanel server path on live site) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;500;600;700&family=Heebo:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">דלג לתוכן הראשי</a>
+
+  <!-- Top Announcement Bar (clean, no broken GTranslate widget) -->
+  <div class="announcement-bar" role="region" aria-label="הודעת משלוחים ויצירת קשר">
+    <div class="container announcement-inner">
+      <span>משלוח מהיר לכל הארץ (35 ₪) · איסוף עצמי חינם מהקליניקה בבת ים</span>
+      <span class="announcement-sep" aria-hidden="true">|</span>
+      <a href="tel:0547780402" class="announcement-link">לייעוץ אישי: 054-7780402</a>
+    </div>
+  </div>
+
+  <!-- Sticky Clean Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <button class="icon-btn mobile-menu-btn" id="mobileMenuOpen" aria-label="פתיחת תפריט ניווט" aria-expanded="false">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+
+      <a href="#top" class="brand-logo" aria-label="דיקלה קוסמטיקס - דף הבית">
+        <img src="assets/images/media-23.png" alt="Dikla Cosmetics - דיקלה קוסמטיקס" width="136" height="82" />
+      </a>
+
+      <nav class="main-nav" aria-label="ניווט ראשי">
+        <a href="#shop" class="nav-link" data-filter-jump="bestsellers">החנות שלנו</a>
+        <a href="#shop" class="nav-link" data-filter-jump="bundles">המארזים שלנו</a>
+        <a href="#treatments" class="nav-link">טיפולים בקליניקה</a>
+        <a href="#about" class="nav-link">קצת עליי</a>
+        <a href="#contact" class="nav-link">יצירת קשר</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="searchOpen" aria-label="חיפוש מוצרים">
+          <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        </button>
+
+        <a href="tel:0547780402" class="header-phone" aria-label="חיוג לקליניקה 054-7780402">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <span>054-7780402</span>
+        </a>
+
+        <button class="cart-trigger" id="cartOpen" aria-label="פתיחת סל הקניות">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span class="cart-label">סל קניות</span>
+          <span class="cart-badge" id="cartCount">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section: Clean, uncropped, inviting, conversion-first -->
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-eyebrow">
+            <span class="dot" aria-hidden="true"></span>
+            מוצרי טיפוח מקצועיים · מיוצרים בישראל · 25+ שנות ניסיון
+          </div>
+          <h1>עור זוהר, בריא ומטופח — עם תוצאות שרואים באמת.</h1>
+          <p class="hero-subtitle">
+            פורמולות פעילות שפותחו בקליניקה של דיקלה בבת ים לשגרת טיפוח יומיומית מדויקת,
+            לצד טיפולי פנים ואסתטיקה מתקדמים בהתאמה אישית.
+          </p>
+          <div class="hero-cta-group">
+            <a href="#shop" class="btn btn-primary btn-lg">לרכישה בחנות</a>
+            <a href="https://wa.me/972547780402?text=%D7%94%D7%99%D7%99%20%D7%93%D7%99%D7%A7%D7%9C%D7%94%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%94%D7%AA%D7%90%D7%9E%D7%AA%20%D7%9E%D7%95%D7%A6%D7%A8%D7%99%D7%9D%20%D7%9C%D7%A2%D7%95%D7%A8%20%D7%A9%D7%9C%D7%99" target="_blank" rel="noopener" class="btn btn-outline btn-lg">
+              לייעוץ והתאמה אישית
+            </a>
+          </div>
+          <ul class="hero-trust-list">
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg>
+              רכיבים פעילים בריכוז קליני
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg>
+              משלוח מהיר עד הבית
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg>
+              ליווי אישי לפני ואחרי הרכישה
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-image-card">
+            <img
+              src="assets/images/media-41.jpeg"
+              alt="קולקציית מוצרי הטיפוח המקצועיים של דיקלה קוסמטיקס"
+              class="hero-main-img"
+            />
+            <div class="hero-floating-card">
+              <span class="floating-tag">הבחירה של הקליניקה</span>
+              <strong>סרום ויטמין <bdi>C</bdi> · 30 מ"ל</strong>
+              <div class="floating-bottom">
+                <span>220 ₪</span>
+                <button class="text-link-btn" data-quick-view="vitamin-c">לפרטים והוספה ←</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Uncropped Seasonal Winter Glow Spotlight Strip (exact 2:1 frame, zero clipping!) -->
+    <section class="seasonal-strip">
+      <div class="container">
+        <div class="seasonal-card">
+          <div class="seasonal-media">
+            <img
+              src="assets/images/media-47.png"
+              alt="קולקציית Winter Glow — מוצרי החורף של דיקלה קוסמטיקס"
+              loading="lazy"
+            />
+          </div>
+          <div class="seasonal-body">
+            <span class="section-pill">קולקציית החורף</span>
+            <h2>Winter Glow — שגרת הזוהר וההזנה של הקליניקה</h2>
+            <p>שילובים מדויקים של סרומים פעילים, ניקוי עדין וקרמים משקמים להחזרת הלחות, הרכות והזוהר הטבעי לעור.</p>
+            <a href="#shop" class="btn btn-primary" data-filter-jump="bundles">לצפייה במארזי החורף</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Shop & Bestsellers Section (100% fixes desktop overlap, clean filters, working cart) -->
+    <section class="section shop-section" id="shop">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-pill">החנות שלנו</span>
+            <h2>המוצרים הנמכרים ביותר</h2>
+            <p class="section-desc">מוצרי טיפוח מקצועיים, מיוצרים בישראל, עם רכיבים פעילים לתוצאות אמיתיות.</p>
+          </div>
+          <div class="shop-meta-note">כל המחירים כוללים מע"מ</div>
+        </div>
+
+        <!-- Category Filter Pills -->
+        <div class="filter-bar" role="tablist" aria-label="סינון מוצרים לפי קטגוריה">
+          <button class="filter-pill active" role="tab" aria-selected="true" data-filter="bestsellers">הנמכרים ביותר</button>
+          <button class="filter-pill" role="tab" aria-selected="false" data-filter="bundles">המארזים שלנו</button>
+          <button class="filter-pill" role="tab" aria-selected="false" data-filter="serums">סרומים</button>
+          <button class="filter-pill" role="tab" aria-selected="false" data-filter="antiaging">זוהר &amp; אנטיאייג'ינג</button>
+          <button class="filter-pill" role="tab" aria-selected="false" data-filter="cleansing">ניקוי &amp; איזון</button>
+          <button class="filter-pill" role="tab" aria-selected="false" data-filter="spf">הגנה SPF</button>
+          <button class="filter-pill" role="tab" aria-selected="false" data-filter="all">כל המוצרים (28)</button>
+        </div>
+
+        <!-- Products Grid -->
+        <div class="products-grid" id="productsGrid" aria-live="polite"></div>
+
+        <div class="shop-footer-cta" id="shopToggleWrap">
+          <button class="btn btn-outline" id="showAllBtn">להצגת כל המוצרים בקטלוג</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 Discovery Cards (Fixed swapped URLs + High-contrast legible buttons!) -->
+    <section class="section discovery-section">
+      <div class="container">
+        <div class="discovery-grid">
+          <a href="#treatments" class="discovery-card">
+            <img
+              src="assets/images/media-01.jpg"
+              alt="טיפולים בקליניקה של דיקלה בבת ים"
+              loading="lazy"
+            />
+            <div class="discovery-overlay">
+              <span class="discovery-kicker">הקליניקה בבת ים</span>
+              <h3>טיפולים בקליניקה</h3>
+              <span class="discovery-btn">לכל הטיפולים ←</span>
+            </div>
+          </a>
+
+          <a href="#shop" class="discovery-card" data-filter-jump="bundles">
+            <img
+              src="assets/images/media-46.png"
+              alt="המארזים שלנו - שגרת טיפוח משתלמת"
+              loading="lazy"
+            />
+            <div class="discovery-overlay">
+              <span class="discovery-kicker">שגרה שלמה במחיר משתלם</span>
+              <h3>המארזים שלנו</h3>
+              <span class="discovery-btn">לצפייה במארזים ←</span>
+            </div>
+          </a>
+
+          <a href="#about" class="discovery-card">
+            <img
+              src="assets/images/media-16.jpg"
+              alt="קצת עליי - דיקלה קוסמטיקס"
+              loading="lazy"
+            />
+            <div class="discovery-overlay">
+              <span class="discovery-kicker">25+ שנות ניסיון ומומחיות</span>
+              <h3>קצת עליי</h3>
+              <span class="discovery-btn">הכירי את דיקלה ←</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Routine / How It Works Strip (Simple, clean, builds purchase confidence) -->
+    <section class="section routine-section">
+      <div class="container">
+        <div class="section-header centered">
+          <span class="section-pill">פשוט, נקי ואפקטיבי</span>
+          <h2>שגרת הבוקר והערב ב-4 צעדים פשוטים</h2>
+          <p class="section-desc">לא צריך 12 מוצרים על המדף — רק את הרכיבים הנכונים בסדר הנכון.</p>
+        </div>
+
+        <div class="routine-grid">
+          <div class="routine-step">
+            <span class="step-num">01</span>
+            <h3>ניקוי יסודי ועדין</h3>
+            <p>סבון פחם או קלנזר חומצות להסרת שומן, לכלוך ושאריות איפור כהכנה לספיגה.</p>
+          </div>
+          <div class="routine-step">
+            <span class="step-num">02</span>
+            <h3>סרום פעיל ממוקד</h3>
+            <p>3–4 טיפות של ויטמין C, חומצה היאלורונית או קולגן על עור נקי לספיגה עמוקה.</p>
+          </div>
+          <div class="routine-step">
+            <span class="step-num">03</span>
+            <h3>לחות ושיקום</h3>
+            <p>קרם לחות מתקדם או קרם משקם הנועל את הרכיבים הפעילים ומזין את העור.</p>
+          </div>
+          <div class="routine-step">
+            <span class="step-num">04</span>
+            <h3>הגנה יומיומית SPF50</h3>
+            <p>בבוקר — שכבת הגנה קלילה עם או בלי גוון BB לשמירה על תוצאות הטיפול.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Clinic Treatments Section (Clean 6 real treatments, typos fixed, no English leftovers) -->
+    <section class="section treatments-section" id="treatments">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-pill">טיפולים בקליניקה</span>
+            <h2>טיפולי פנים ואסתטיקה בהתאמה אישית</h2>
+            <p class="section-desc">בקליניקה שלנו בבת ים משלבים מכשור מתקדם עם חומרים פעילים וגישה עדינה ומדויקת לכל סוג עור. לחצי על כל טיפול לצפייה בהסבר מלא, תמונות לפני/אחרי וסרטונים מהקליניקה.</p>
+          </div>
+          <a href="#contact" class="btn btn-outline">לתיאום ייעוץ בקליניקה</a>
+        </div>
+
+        <!-- Featured Spotlight: New Ice-Handle Laser -->
+        <div class="laser-spotlight">
+          <div class="laser-spotlight-content">
+            <span class="section-pill">הלייזר החדש בקליניקה · ידית קרח</span>
+            <h3>הסרת שיער בלייזר עם ידית קרח — חלק, מהיר וכמעט ללא כאב</h3>
+            <p>
+              טכנולוגיית לייזר ממוקדת לשורש השערה בשילוב <strong>ידית קרח מקררת בזמן אמת</strong> המגנה על העור והופכת את הטיפול לנעים, מהיר ובטוח הרבה יותר — גם באזורים רגישים.
+            </p>
+            <ul class="laser-bullets">
+              <li>קירור רציף בידית קרח למינימום תחושת כאב</li>
+              <li>תוצאות חלקות וארוכות טווח (לרוב 6–8 מפגשים)</li>
+              <li>כולל סרטון הסבר של דיקלה ותמונות לפני/אחרי אמיתיות</li>
+            </ul>
+            <div class="laser-actions">
+              <button type="button" class="btn btn-primary" data-open-treatment="ice-laser">לצפייה בסרטון, דוגמאות והסבר מלא</button>
+              <a href="#contact" class="btn btn-outline" data-select-treatment="הסרת שיער עם ידית קרח">לתיאום ייעוץ ללייזר</a>
+            </div>
+          </div>
+          <div class="laser-spotlight-media" data-open-treatment="ice-laser" role="button" tabindex="0" aria-label="פתיחת סרטון ודוגמאות של הסרת שיער בלייזר עם ידית קרח">
+            <img src="assets/images/media-24.jpg" alt="לפני ואחרי הסרת שיער בלייזר עם ידית קרח" loading="lazy" />
+            <span class="media-play-badge">▶ לצפייה בסרטון + תמונות לפני/אחרי</span>
+          </div>
+        </div>
+
+        <div class="treatments-grid" id="treatmentsGrid"></div>
+      </div>
+    </section>
+
+    <!-- About Dikla Section -->
+    <section class="section about-section" id="about">
+      <div class="container about-grid">
+        <div class="about-image-wrap">
+          <img
+            src="assets/images/media-13.jpg"
+            alt="דיקלה — קוסמטיקאית מוסמכת ומייסדת דיקלה קוסמטיקס"
+            loading="lazy"
+          />
+        </div>
+
+        <div class="about-content">
+          <span class="section-pill">קצת עליי</span>
+          <h2>נעים להכיר, אני דיקלה</h2>
+          <p class="about-lead">
+            קוסמטיקאית מוסמכת מבת ים עם למעלה מ-25 שנות ניסיון בתחום הקוסמטיקה והאסתטיקה.
+          </p>
+          <p>
+            הדרך שלי התחילה כבר בגיל ההתבגרות מתוך חיפוש אישי אחר פתרונות אמיתיים ויעילים לעור.
+            למדתי קוסמטיקה בארץ והעמקתי את ההתמחות שלי בהשתלמויות ברומא, פריז ומדריד — כדי להביא
+            לקליניקה את השיטות והפורמולות המתקדמות ביותר.
+          </p>
+          <p>
+            פיתחתי קו מוצרים אישי המבוסס על חומרים פעילים שנבחרו בקפידה כדי להעניק תוצאות מרשימות
+            וארוכות טווח — בבית ובקליניקה. המטרה שלי בכל טיפול ובכל התאמת מוצר היא להעניק לך
+            חוויה מרגיעה, מקצועית וביטחון מחודש בעור שלך.
+          </p>
+
+          <div class="about-stats">
+            <div class="stat-item">
+              <strong>25+</strong>
+              <span>שנות ניסיון קליני</span>
+            </div>
+            <div class="stat-item">
+              <strong>100%</strong>
+              <span>מיוצר בישראל</span>
+            </div>
+            <div class="stat-item">
+              <strong>אישי</strong>
+              <span>ליווי והתאמה לכל עור</span>
+            </div>
+          </div>
+
+          <div class="about-actions">
+            <a href="#contact" class="btn btn-primary">לתיאום טיפול או ייעוץ</a>
+            <a href="#shop" class="btn btn-outline">לקו המוצרים שלי</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Clean Consultation / Contact Section -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="contact-card">
+          <div class="contact-info">
+            <span class="section-pill">ייעוץ והתאמה אישית</span>
+            <h2>מתלבטת מה הכי מתאים לעור שלך?</h2>
+            <p>
+              השאירי פרטים ונחזור אלייך לשיחת ייעוץ קצרה ואישית להתאמת מוצרים או לתיאום תור בקליניקה בבת ים — בלי התחייבות.
+            </p>
+            <div class="contact-direct-list">
+              <a href="tel:0547780402" class="contact-direct-item">
+                <span class="direct-icon" aria-hidden="true">📞</span>
+                <div>
+                  <small>טלפון</small>
+                  <strong>054-7780402</strong>
+                </div>
+              </a>
+              <a href="https://wa.me/972547780402" target="_blank" rel="noopener" class="contact-direct-item">
+                <span class="direct-icon" aria-hidden="true">💬</span>
+                <div>
+                  <small>וואטסאפ ישיר</small>
+                  <strong>לשיחה מהירה בוואטסאפ</strong>
+                </div>
+              </a>
+              <div class="contact-direct-item">
+                <span class="direct-icon" aria-hidden="true">📍</span>
+                <div>
+                  <small>כתובת הקליניקה</small>
+                  <strong>דוד מסיקה 12, בת ים</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="leadName">שם מלא</label>
+              <input type="text" id="leadName" name="name" placeholder="איך קוראים לך?" required />
+            </div>
+            <div class="form-group">
+              <label for="leadPhone">טלפון</label>
+              <input type="tel" id="leadPhone" name="phone" placeholder="050-0000000" required />
+            </div>
+            <div class="form-group">
+              <label for="leadTopic">במה אוכל לעזור?</label>
+              <select id="leadTopic" name="topic">
+                <option value="התאמת מוצרי טיפוח">התאמת מוצרי טיפוח</option>
+                <option value="טיפול פנים בטכנולוגיות מתקדמות">טיפול פנים בטכנולוגיות מתקדמות</option>
+                <option value="פילינג ירוק">פילינג ירוק</option>
+                <option value="פדיקור רפואי">פדיקור רפואי</option>
+                <option value="מיקרובליידינג ומחיקה בלייזר">מיקרובליידינג ומחיקה בלייזר</option>
+                <option value="הסרת שיער עם ידית קרח / אפילציה">הסרת שיער עם ידית קרח / אפילציה</option>
+                <option value="שאלה לגבי הזמנה קיימת">שאלה לגבי הזמנה קיימת</option>
+              </select>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">שליחת פרטים לחזרה</button>
+            <p class="form-note" id="contactFeedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Clean, Credible Footer (Fixes email typo, copyright typo, fake payment logos, 404 privacy link, adds accessibility) -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <img src="assets/images/media-23.png" alt="דיקלה קוסמטיקס" width="124" height="75" />
+        <p>
+          מוצרי טיפוח פעילים שפותחו בישראל וקליניקה לאסתטיקה מתקדמת בבת ים.
+          מקצועיות, ניקיון ותוצאות אמיתיות כבר מעל 25 שנה.
+        </p>
+        <div class="social-links">
+          <a href="https://www.instagram.com/dikla.cosmetics/profilecard/?igsh=MWg2YWF6NWg4Mmd2Zw==" target="_blank" rel="noopener" aria-label="אינסטגרם">Instagram</a>
+          <a href="https://www.facebook.com/share/ct9bivMDwXYnUZt9/" target="_blank" rel="noopener" aria-label="פייסבוק">Facebook</a>
+          <a href="https://wa.me/972547780402" target="_blank" rel="noopener" aria-label="וואטסאפ">WhatsApp</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>ניווט מהיר</h4>
+        <ul>
+          <li><a href="#shop" data-filter-jump="bestsellers">החנות שלנו</a></li>
+          <li><a href="#shop" data-filter-jump="bundles">המארזים שלנו</a></li>
+          <li><a href="#treatments">טיפולים בקליניקה</a></li>
+          <li><a href="#about">קצת עליי</a></li>
+          <li><a href="#contact">יצירת קשר</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>מידע ושירות</h4>
+        <ul>
+          <li><button class="footer-link-btn" data-legal="shipping">משלוחים, החלפות ותקנון</button></li>
+          <li><button class="footer-link-btn" data-legal="privacy">מדיניות פרטיות</button></li>
+          <li><button class="footer-link-btn" data-legal="accessibility">הצהרת נגישות</button></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>יצירת קשר</h4>
+        <ul class="footer-contact-list">
+          <li>טלפון: <a href="tel:0547780402">054-7780402</a></li>
+          <li>אימייל: <a href="mailto:service@dk-cosmtics.com">service@dk-cosmtics.com</a></li>
+          <li>כתובת: דוד מסיקה 12, בת ים</li>
+          <li class="payment-trust">תשלום מאובטח בכרטיס אשראי (יעד שריג)</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <span>© 2026 Dikla Cosmetics · דיקלה קוסמטיקס. כל הזכויות שמורות.</span>
+        <span>קליניקה וחנות אונליין · בת ים, ישראל</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button (clean & non-intrusive) -->
+  <a
+    href="https://wa.me/972547780402?text=%D7%94%D7%99%D7%99%20%D7%93%D7%99%D7%A7%D7%9C%D7%94%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%99%D7%99%D7%A2%D7%95%D7%A5"
+    target="_blank"
+    rel="noopener"
+    class="floating-wa"
+    aria-label="לשיחה בוואטסאפ עם דיקלה"
+  >
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.59 5.95L0 24l6.33-1.66a11.85 11.85 0 0 0 5.73 1.46h.01c6.55 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42ZM12.07 21.8h-.01a9.86 9.86 0 0 1-5.03-1.38l-.36-.21-3.76.98 1-3.66-.24-.38a9.86 9.86 0 0 1-1.51-5.25c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.9 7c0 5.46-4.44 9.89-9.89 9.89Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.47-1.75-1.65-2.05-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35Z"/></svg>
+    <span>וואטסאפ</span>
+  </a>
+
+  <!-- Accessibility Toolbar Toggle -->
+  <button class="floating-a11y" id="a11yToggle" aria-label="תפריט נגישות" aria-expanded="false">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="4" r="2"/><path d="M5 8h14"/><path d="M12 8v12"/><path d="m8 20 4-6 4 6"/></svg>
+  </button>
+
+  <div class="a11y-panel" id="a11yPanel" hidden role="dialog" aria-label="אפשרויות נגישות">
+    <div class="a11y-header">
+      <strong>נגישות</strong>
+      <button class="close-x" id="a11yClose" aria-label="סגירת תפריט נגישות">×</button>
+    </div>
+    <button class="a11y-opt" id="a11yFontInc">הגדלת טקסט</button>
+    <button class="a11y-opt" id="a11yContrast">ניגודיות גבוהה</button>
+    <button class="a11y-opt" id="a11yLinks">הדגשת קישורים</button>
+    <button class="a11y-opt" id="a11yReset">איפוס הגדרות</button>
+    <button class="a11y-opt a11y-statement-btn" data-legal="accessibility">הצהרת נגישות</button>
+  </div>
+
+  <!-- Mobile Nav Drawer -->
+  <div class="drawer-backdrop" id="backdrop" hidden></div>
+
+  <aside class="mobile-drawer" id="mobileDrawer" hidden aria-label="תפריט מובייל">
+    <div class="drawer-header">
+      <strong>תפריט</strong>
+      <button class="close-x" id="mobileMenuClose" aria-label="סגירת תפריט">×</button>
+    </div>
+    <nav class="mobile-nav-links">
+      <a href="#shop" data-filter-jump="bestsellers">החנות שלנו</a>
+      <a href="#shop" data-filter-jump="bundles">המארזים שלנו</a>
+      <a href="#shop" data-filter-jump="serums">סרומים</a>
+      <a href="#treatments">טיפולים בקליניקה</a>
+      <a href="#about">קצת עליי</a>
+      <a href="#contact">יצירת קשר</a>
+      <a href="tel:0547780402" class="mobile-phone-cta">חיוג לקליניקה: 054-7780402</a>
+    </nav>
+  </aside>
+
+  <!-- Search Modal -->
+  <div class="modal" id="searchModal" hidden role="dialog" aria-modal="true" aria-label="חיפוש מוצרים">
+    <div class="modal-card search-modal-card">
+      <div class="modal-header">
+        <strong>חיפוש מוצרים</strong>
+        <button class="close-x" data-close-modal aria-label="סגירת חיפוש">×</button>
+      </div>
+      <input type="search" id="searchInput" class="search-input" placeholder="חפשי סרום, קרם לחות, מארז אקנה, SPF..." autocomplete="off" />
+      <div class="search-results" id="searchResults"></div>
+    </div>
+  </div>
+
+  <!-- Product Quick-View Modal -->
+  <div class="modal" id="productModal" hidden role="dialog" aria-modal="true" aria-label="פרטי מוצר">
+    <div class="modal-card product-modal-card">
+      <button class="close-x modal-float-close" data-close-modal aria-label="סגירה">×</button>
+      <div class="product-modal-body" id="productModalBody"></div>
+    </div>
+  </div>
+
+  <!-- Treatment Details & Examples Modal (Photos, Videos & Full Explanation) -->
+  <div class="modal" id="treatmentModal" hidden role="dialog" aria-modal="true" aria-label="פרטי טיפול ודוגמאות">
+    <div class="modal-card treatment-modal-card">
+      <button class="close-x modal-float-close" data-close-modal aria-label="סגירה">×</button>
+      <div class="treatment-modal-body" id="treatmentModalBody"></div>
+    </div>
+  </div>
+
+  <!-- Legal / Accessibility / Privacy Modal -->
+  <div class="modal" id="legalModal" hidden role="dialog" aria-modal="true" aria-label="מידע משפטי">
+    <div class="modal-card legal-modal-card">
+      <div class="modal-header">
+        <strong id="legalModalTitle">מידע</strong>
+        <button class="close-x" data-close-modal aria-label="סגירה">×</button>
+      </div>
+      <div class="legal-modal-content" id="legalModalContent"></div>
+    </div>
+  </div>
+
+  <!-- Local Standalone Checkout Modal (Ready for future payment gateway hookup) -->
+  <div class="modal" id="checkoutModal" hidden role="dialog" aria-modal="true" aria-label="השלמת הזמנה">
+    <div class="modal-card checkout-modal-card">
+      <div class="modal-header">
+        <strong>השלמת הזמנה</strong>
+        <button class="close-x" data-close-modal aria-label="סגירה">×</button>
+      </div>
+      <div class="checkout-modal-body" id="checkoutModalBody"></div>
+    </div>
+  </div>
+
+  <!-- Slide-out Shopping Cart Drawer -->
+  <aside class="cart-drawer" id="cartDrawer" hidden aria-label="סל קניות">
+    <div class="drawer-header">
+      <strong>סל הקניות שלך</strong>
+      <button class="close-x" id="cartClose" aria-label="סגירת סל קניות">×</button>
+    </div>
+
+    <div class="cart-items" id="cartItems"></div>
+
+    <div class="cart-footer" id="cartFooter">
+      <div class="shipping-choice">
+        <label class="radio-option">
+          <input type="radio" name="shippingMethod" value="delivery" checked />
+          <span>משלוח עד הבית — 35 ₪</span>
+        </label>
+        <label class="radio-option">
+          <input type="radio" name="shippingMethod" value="pickup" />
+          <span>איסוף עצמי מהקליניקה (בת ים) — חינם</span>
+        </label>
+      </div>
+
+      <div class="cart-summary-lines">
+        <div class="summary-row"><span>סכום ביניים</span><strong id="cartSubtotal">0 ₪</strong></div>
+        <div class="summary-row"><span>משלוח</span><span id="cartShipping">35 ₪</span></div>
+        <div class="summary-row total-row"><span>סה"כ לתשלום (כולל מע"מ)</span><strong id="cartTotal">0 ₪</strong></div>
+      </div>
+
+      <div class="cart-actions">
+        <button type="button" class="btn btn-primary btn-full" id="checkoutBtn">
+          להמשך להשלמת הזמנה
+        </button>
+        <button type="button" class="btn btn-outline btn-full" id="whatsappOrderBtn">
+          שליחת ההזמנה בוואטסאפ לדיקלה
+        </button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
